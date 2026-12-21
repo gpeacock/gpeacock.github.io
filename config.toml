@@ -1,33 +1,97 @@
-# The URL the site will be built for
 base_url = "https://gpeacock.github.io"
 title = "Gavin Peacock"
-description = "My personal website and blog"
+description = "Essays on technology — how it got here, where it's going — and the occasional detour into art and history."
 theme = "tabi"
+author = "Gavin Peacock"
+default_language = "en"
 
-# Whether to automatically compile all Sass files in the sass directory
 compile_sass = true
-
-# Whether to build a search index to be used later on by a JavaScript library
+minify_html = true
 build_search_index = true
 generate_feeds = true
+feed_filenames = ["atom.xml"]
 
 taxonomies = [
     { name = "tags", feed = true },
 ]
 
+[search]
+include_title = true
+include_description = true
+include_path = true
+include_content = true
+index_format = "elasticlunr_json"
+
 [markdown]
-# Whether to do syntax highlighting
-# Theme can be customised by setting the `highlight_theme` variable to a theme supported by Zola
 highlight_code = true
+highlight_theme = "css"      # tabi's own light/dark code colours
+smart_punctuation = true     # "quotes" and -- dashes become proper typography
+bottom_footnotes = true      # [^1] footnotes collect at the end of a post
+external_links_class = "external"
+
+[link_checker]
+internal_level = "warn"
 
 [extra]
-# Put all your custom variables here
-# Tabi-specific settings
-theme_color = "blue"
+# --- Look -----------------------------------------------------------------
+skin = "blue"                # try: teal, indigo_ingot, monochrome, evangelion…
+browser_theme_color = "#1a73e8"
+theme_switcher = true        # light / dark toggle
+favicon_emoji = "✍️"
 
-# Navigation menu
+# --- Posts ----------------------------------------------------------------
+show_author = false
+show_reading_time = true
+show_date = true
+long_date_format = "%B %-d, %Y"
+short_date_format = ""
+archive_date_format = ""
+toc = false                  # turn on per post with  [extra] toc = true
+footnote_backlinks = true
+copy_button = true
+katex = false                # per post: [extra] katex = true   (math)
+mermaid = false              # per post: [extra] mermaid = true (diagrams)
+serve_local_mermaid = true
+show_previous_next_article_links = true
+quick_navigation_buttons = true
+compact_tags = false
+tag_sorting = "frequency"
+full_content_in_feed = true  # feed readers get the whole post
+
+# "See changes" / "View source" links on each post, pointing at this repo
+remote_repository_url = "https://github.com/gpeacock/gpeacock.github.io"
+remote_repository_branch = "main"
+show_remote_changes = false
+show_remote_source = false
+
+# --- Navigation -----------------------------------------------------------
 menu = [
-    { name = "blog", url = "blog", trailing_slash = true },
-    { name = "projects", url = "projects", trailing_slash = true },
+    { name = "writing", url = "blog", trailing_slash = true },
+    { name = "archive", url = "archive", trailing_slash = true },
+    { name = "tags", url = "tags", trailing_slash = true },
     { name = "about", url = "about", trailing_slash = true },
+]
+
+footer_menu = [
+    { url = "sitemap.xml", name = "sitemap", trailing_slash = false },
+]
+
+feed_icon = true
+email = "Z3ZucGVhY29ja0BnbWFpbC5jb20="   # base64, keeps scrapers off it
+socials = [
+    { name = "github", url = "https://github.com/gpeacock", icon = "github" },
+    { name = "linkedin", url = "https://www.linkedin.com/in/gpeacock", icon = "linkedin" },
+]
+
+copyright = "© $CURRENT_YEAR $AUTHOR"
+
+# --- Security headers (allow https images and YouTube/Vimeo embeds) -------
+enable_csp = true
+allowed_domains = [
+    { directive = "font-src", domains = ["'self'", "data:"] },
+    { directive = "img-src", domains = ["'self'", "https://*", "data:"] },
+    { directive = "media-src", domains = ["'self'"] },
+    { directive = "script-src", domains = ["'self'"] },
+    { directive = "style-src", domains = ["'self'"] },
+    { directive = "frame-src", domains = ["player.vimeo.com", "https://www.youtube-nocookie.com"] },
 ]

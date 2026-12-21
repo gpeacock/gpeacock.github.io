@@ -1,6 +1,9 @@
 +++
-title = "Blog"
+title = "Writing"
 sort_by = "date"
-render = true
-paginate_by = 5
+paginate_by = 10
+insert_anchor_links = "heading"
+
+[extra]
+show_previous_next_article_links = true
 +++
