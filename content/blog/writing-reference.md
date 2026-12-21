@@ -45,32 +45,39 @@ Put a post in its own folder (`scripts/new-post.sh "Title" --bundle`) and drop i
 For a wide image, or one that swaps in dark mode, tabi has shortcodes:
 
 ```
-{{/* full_width_image(src="photo.jpg", alt="…") */}}
-{{/* dual_theme_image(light_src="light.png", dark_src="dark.png", alt="…") */}}
+{% raw %}{{< full_width_image src="photo.jpg" alt="…" />}}{% endraw %}
+{% raw %}{{< dual_theme_image light_src="light.png" dark_src="dark.png" alt="…" />}}{% endraw %}
 ```
 
 ## Side notes
 
-{% aside() %}
+{% <aside> %}
 An aside floats in the margin on wide screens -- handy for a date or a "by the way" that shouldn't interrupt the main text.
-{% end %}
+{% </aside> %}
 
 The aside above sits next to this paragraph.
 
 ## Callouts
 
-{% admonition(type="note", title="Note") %}
+GitHub-style alerts work too:
+
+> [!TIP]
+> Plain Markdown, so they also read fine on GitHub.
+
+Or tabi's own admonitions:
+
+{% <admonition type="note" title="Note"> %}
 Admonitions come in note, tip, info, warning and danger.
-{% end %}
+{% </admonition> %}
 
 ## Diagrams
 
 Set `mermaid = true` under `[extra]` in the post's front matter, then:
 
-{% mermaid() %}
+{% <mermaid> %}
 flowchart LR
     Mainframe --> PC --> Web --> Mobile --> AI
-{% end %}
+{% </mermaid> %}
 
 ## Multi-part series
 

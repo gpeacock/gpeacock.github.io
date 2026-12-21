@@ -6,7 +6,7 @@ Personal site, built with [Zola](https://www.getzola.org) and the [tabi](https:/
 
 ```sh
 git clone --recurse-submodules https://github.com/gpeacock/gpeacock.github.io.git
-brew install zola        # or see getzola.org/documentation/getting-started/installation
+brew install zola        # needs Zola 0.23.6 or newer
 ```
 
 (If you already cloned without `--recurse-submodules`: `git submodule update --init`.)

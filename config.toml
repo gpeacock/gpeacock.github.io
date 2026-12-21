@@ -23,11 +23,14 @@ include_content = true
 index_format = "elasticlunr_json"
 
 [markdown]
-highlight_code = true
-highlight_theme = "css"      # tabi's own light/dark code colours
 smart_punctuation = true     # "quotes" and -- dashes become proper typography
 bottom_footnotes = true      # [^1] footnotes collect at the end of a post
 external_links_class = "external"
+github_alerts = true         # > [!NOTE] style callouts
+
+[markdown.highlighting]
+theme = "catppuccin-frappe"
+style = "class"
 
 [link_checker]
 internal_level = "warn"
@@ -43,11 +46,10 @@ favicon_emoji = "✍️"
 show_author = false
 show_reading_time = true
 show_date = true
-long_date_format = "%B %-d, %Y"
+long_date_format = "MMMM d, y"
 short_date_format = ""
 archive_date_format = ""
 toc = false                  # turn on per post with  [extra] toc = true
-footnote_backlinks = true
 copy_button = true
 katex = false                # per post: [extra] katex = true   (math)
 mermaid = false              # per post: [extra] mermaid = true (diagrams)
