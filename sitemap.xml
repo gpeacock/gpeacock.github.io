@@ -8,6 +8,9 @@
         <loc>https://gpeacock.github.io/about/</loc>
     </url>
     <url>
+        <loc>https://gpeacock.github.io/archive/</loc>
+    </url>
+    <url>
         <loc>https://gpeacock.github.io/blog/</loc>
     </url>
     <url>
@@ -18,18 +21,9 @@
         <loc>https://gpeacock.github.io/blog/page/1/</loc>
     </url>
     <url>
-        <loc>https://gpeacock.github.io/projects/</loc>
-    </url>
-    <url>
-        <loc>https://gpeacock.github.io/projects/my-first-project/</loc>
-    </url>
-    <url>
         <loc>https://gpeacock.github.io/tags/</loc>
     </url>
     <url>
-        <loc>https://gpeacock.github.io/tags/demo/</loc>
-    </url>
-    <url>
-        <loc>https://gpeacock.github.io/tags/web/</loc>
+        <loc>https://gpeacock.github.io/tags/meta/</loc>
     </url>
 </urlset>
