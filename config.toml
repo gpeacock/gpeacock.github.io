@@ -1,6 +1,6 @@
 base_url = "https://gpeacock.github.io"
 title = "Gavin Peacock"
-description = "Essays on technology — how it got here, where it's going — and the occasional detour into art and history."
+description = "Thoughts from many years in tech and being human"
 theme = "tabi"
 author = "Gavin Peacock"
 default_language = "en"
