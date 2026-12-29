@@ -14,8 +14,12 @@
         <loc>https://gpeacock.github.io/blog/</loc>
     </url>
     <url>
-        <loc>https://gpeacock.github.io/blog/my-first-post/</loc>
-        <lastmod>2025-01-05</lastmod>
+        <loc>https://gpeacock.github.io/blog/how-i-got-involved-with-content-credentials/</loc>
+        <lastmod>2026-12-29</lastmod>
+    </url>
+    <url>
+        <loc>https://gpeacock.github.io/blog/old-school-hacking-at-fujitsu/</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://gpeacock.github.io/blog/page/1/</loc>
@@ -24,6 +28,12 @@
         <loc>https://gpeacock.github.io/tags/</loc>
     </url>
     <url>
-        <loc>https://gpeacock.github.io/tags/meta/</loc>
+        <loc>https://gpeacock.github.io/tags/c2pa/</loc>
+    </url>
+    <url>
+        <loc>https://gpeacock.github.io/tags/history/</loc>
+    </url>
+    <url>
+        <loc>https://gpeacock.github.io/tags/software/</loc>
     </url>
 </urlset>
