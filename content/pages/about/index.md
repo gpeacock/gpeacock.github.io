@@ -17,7 +17,7 @@ I like to invent things and learn stuff. I haven't had my own site before, so th
 
 - My day job is at Adobe, working on the Content Authenticity Initiative.
 - I'm a FIRST Tech Challenge robotics coach.
-- I'm into genealogy.
+- I'm into history, genealogy.
 
 ## Get in Touch
 

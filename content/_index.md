@@ -3,14 +3,16 @@ title = "Latest writing"
 sort_by = "date"
 
 [extra]
-header = { title = "About this site" }
+header = { title = "Introduction" }
 section_path = "blog/_index.md"
 max_posts = 6
 +++
 
-Whoever you are, there's a good chance I've built something that has impacted your life.
-But I'm not the person anyone writes articles about. 
-I work behind the scenes inventing things using whatever skills I have.
-There are stories you'll never hear unless someone writes them down.
-Here's my part.
+This is a place for me to post things I'm thinking about.
+Some of it will be first-hand accounts of old school programming stuff.
+I've been doing this for over 40 years at some pivotal points.
+As a history buff and lit major, I know the importance of first-hand sources.
+I'll also post about other wide-ranging interests.
+It will be painfully obvious that none of this is AI generated. Bear with me.
+
 
